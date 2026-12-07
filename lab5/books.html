@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Непрочитанные книги - Почерк</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="books.js" defer></script>
+</head>
+<body class="page">
+    <header class="header">
+        <div class="header__inner container">
+            <a class="logo" href="index.html">Почерк.</a>
+            <nav class="nav" aria-label="Основная навигация">
+                <a class="nav__link" href="index.html">Рекомендации</a>
+                <a class="nav__link" href="editor.html">Написать</a>
+                <a class="nav__link" href="profile.html">Профиль</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main container">
+        <p><a href="index.html">← К рекомендациям</a></p>
+
+        <article class="article">
+            <span class="category">Книги</span>
+            <h1>Почему я снова купила книгу, хотя предыдущие не дочитала</h1>
+            <p class="muted"><a href="marina.html">Марина Белова</a> · 8 октября 2026</p>
+
+            <img class="article__image"
+                 src="images/library.jpg"
+                 alt="Книги в библиотеке">
+
+            <p>
+                Я зашла в книжный магазин просто посмотреть.
+                Это фраза, после которой домой обычно возвращаются
+                с новым пакетом.
+            </p>
+
+            <h2>Что уже лежит дома?</h2>
+            <p>Чтобы оценить масштаб ситуации, я составила таблицу.</p>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col" class="table__heading table__cell table__cell_left">Книга</th>
+                        <th scope="col" class="table__heading table__cell table__cell_center">Прочитано страниц</th>
+                        <th scope="col" class="table__heading table__cell table__cell_right">Статус</th>
+                    </tr>
+                </thead>
+                <tbody id="books-table"></tbody>
+            </table>
+            <p class="muted" id="books-status" role="status">Загружаем список книг…</p>
+
+            <h2>Вывод</h2>
+            <p>
+                Возможно, покупать книги и читать книги - два разных
+                увлечения. Пока я решила дочитать хотя бы одну.
+            </p>
+        </article>
+    </main>
+
+    <footer class="footer">Почерк - учебный сайт публикаций</footer>
+</body>
+</html>
+
